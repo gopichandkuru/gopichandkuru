@@ -19,8 +19,8 @@
 <br/>
 
 <div align="center">
-  <h3>⚡ About Me</h3>
-  <p>I am a <b>Computer Science Student</b> and <b>Full Stack Developer</b> from Andhra Pradesh, India. I specialize in the <b>MERN Stack</b> and have a strong passion for <b>Artificial Intelligence & Machine Learning</b>. Constantly building scalable web applications and exploring modern cloud architectures to craft seamless digital experiences.</p>
+  <h3>🤖 About Me</h3>
+  <p>I am a <b>Computer Science Student</b> and <b>AI/ML Developer</b> from India. I specialize in <b>Artificial Intelligence, Machine Learning, and Full Stack Development</b>, with a strong interest in <b>Large Language Models (LLMs), Generative AI, and Retrieval-Augmented Generation (RAG)</b>. Passionate about building intelligent AI-powered applications, developing scalable solutions, and exploring cutting-edge technologies to solve real-world problems.</p>
 </div>
 
 ---
